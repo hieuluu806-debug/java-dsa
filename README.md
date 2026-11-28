@@ -1,2 +1,2 @@
 # java-dsa
-my DSA learing progess tracker
+my DSA learning progess tracker
